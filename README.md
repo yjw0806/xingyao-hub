@@ -2,7 +2,7 @@
 
 **一句话目标，启动一套可验证、可确认、可复盘的 AI 创业运营系统。**
 
-> One goal. Launch an AI venture operating system you can validate, confirm and review.
+> One goal. Launch an AI venture operating system built to validate, confirm and review every step.
 
 星耀枢纽把 AI 能力接入可执行的创业运营流程：先用 **7 道现实门槛**算清启动成本、工时、单位毛利与 7 天付费验证，再把目标拆成 **8 个可验证模块**，按「方向层 → 计划层 → 执行层 → 经营层 → 智能层」五层系统推进到执行、交付与复盘。
 
@@ -13,10 +13,9 @@
 - **English landing page**：<https://yjw0806.github.io/en/>
 - **中文完整说明**：<https://yjw0806.github.io/articles/v3-8-modules.html>
 - **English full article**：<https://yjw0806.github.io/en/articles/v3-8-modules.html>
-- **中文第一分钟指南**：<https://yjw0806.github.io/first-minute.html>
-- **English first-minute guide**：<https://yjw0806.github.io/en/first-minute.html>
+- **中文 1 分钟看懂星耀枢纽**：<https://yjw0806.github.io/first-minute.html>
+- **Stellar Hub in One Minute (English)**：<https://yjw0806.github.io/en/first-minute.html>
 - **反馈与建议**：[GitHub Issues](https://github.com/yjw0806/xingyao-hub/issues)
-- **数据控制页**：<https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3>
 
 ## 演示视频
 
@@ -55,6 +54,8 @@
 ## 2026-12-20 推广与产品更新
 
 - 推广内容结构参考两个高星 GitHub 项目 README 的信息组织方式：`FoundationAgents/MetaGPT`（约 71.8k stars）的「一句话输入 → 明确交付物 → SOP 流程」与 `kortix-ai/CompanyOS`（约 20.9k stars）的「品类定位 → 问题拆解 → 系统分层 → 三步开始」；仅借鉴信息结构，产品文案与数据全部来自星耀枢纽真实能力。
-- 中英文推广页统一升级为 v3：首屏定位、三张价值卡、五层系统、三步开始、真实亮点与工作方式说明均已完成同步。
+- 中英文推广页统一升级为 v4：首屏定位、三张价值卡、五层系统、三步开始、真实亮点与工作方式说明均已完成同步。
+- 中英文「1 分钟指南」重写为 1 分钟看懂星耀枢纽：7 道现实门槛、8 个可验证模块、五层系统、三步开始与 FAQ；清除旧版入驻流程和旧域名链接。
+- 英文主标语润色为 `built to validate, confirm and review every step`，品牌口号改为 `Put AI to work in the real world`；中英文页面补全 Open Graph、Twitter Card 与 JSON-LD 元数据。
 - 中英文演示视频上线：开头为完整星耀枢纽开场动画，随后呈现存在意义、五层系统（视频内「五步 AI 创业运营闭环」信息卡与五层能力逐项对应）与 5 段真实产品界面。
 - 公开展示页：<https://yjw0806.github.io/> ｜ <https://yjw0806.github.io/en/>
