@@ -1,77 +1,60 @@
-# Zhilianhui (YAN99999) · English
+# 星耀枢纽 · Stellar Hub
 
-> **Turn AI into real work** — an AI co-operations and execution workspace for one-person companies, indie builders and small teams.
+**一句话目标，启动一套可验证、可确认、可复盘的 AI 创业运营系统。**
 
-**English landing page:** <https://yjw0806.github.io/en/> ｜ **中文版主页:** <https://yjw0806.github.io/>
-**First-minute guide (English):** <https://yjw0806.github.io/en/first-minute.html> ｜ **中文指南:** <https://yjw0806.github.io/first-minute.html>
+> One goal. Launch an AI venture operating system you can validate, confirm and review.
 
-## Try the public beta
+星耀枢纽把 AI 能力接入可执行的创业运营流程：先用 **7 道现实门槛**算清启动成本、工时、单位毛利与 7 天付费验证，再把目标拆成 **8 个可验证模块**，按「方向层 → 计划层 → 执行层 → 经营层 → 智能层」五层系统推进到执行、交付与复盘。
 
-- **Public beta entry:** <https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
-- **Data-control page:** <https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3>
-- **Long-form article (data ownership):** <https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3/article.html>
-- **Feedback:** [GitHub Issues](https://github.com/yjw0806/YAN99999/issues)
-- **Email:** 1204776001@qq.com
+## 马上体验
 
-The beta supports email / SMS verification sign-in, gives every account private cloud storage (200MB by default, 20MB per file), and defaults to the local free engine first — paid models always show their cost before use.
+- **中文公测入口**：<https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
+- **中文展示主页**：<https://yjw0806.github.io/>
+- **English landing page**：<https://yjw0806.github.io/en/>
+- **中文完整说明**：<https://yjw0806.github.io/articles/v3-8-modules.html>
+- **English full article**：<https://yjw0806.github.io/en/articles/v3-8-modules.html>
+- **中文第一分钟指南**：<https://yjw0806.github.io/first-minute.html>
+- **English first-minute guide**：<https://yjw0806.github.io/en/first-minute.html>
+- **反馈与建议**：[GitHub Issues](https://github.com/yjw0806/xingyao-hub/issues)
+- **数据控制页**：<https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3>
 
-## What it solves
+## 演示视频
 
-Most AI tools hand you an empty input box after sign-up. Zhilianhui gives you a first completable task, **My First Action Plan**, right after onboarding. The in-task AI team drafts a reviewable action card in three stages; once you accept it, the card enters **My Outcomes**, and the next-step task flow plus **Start from this** carry you into the next session. The workspace never stops at a blank page.
+- **中文版（76.5 秒）**：完整开场动画 + 五步 AI 创业运营闭环 + 5 段真实产品界面：<https://aka.doubaocdn.com/s/nHo9gLUYkJ>
+- **English (75.1s)**：<https://aka.doubaocdn.com/s/NECIVBE8OY>
 
-## What's new (Dec 19, 2026)
+## 为什么需要星耀枢纽
 
-- **Site-wide Chinese / English language system:** first-time visitors pick 中文 or English before the main UI mounts; the choice is saved to `zlh_language` and reused on later visits. A quick toggle sits above the username in the Stellar Engine and at the top of the user menu; main app and Stellar Engine stay in sync.
-- **Fewer pages, same features:** Image Studio, App Builder, Cross-border Tools and External AI Tools now share the four tabs of Creator Tools; Profile and My Star merged; Policy News and Living Services merged; Top-up, Withdraw and Transactions merged. Legacy routes redirect and the standalone `/launch` flow stays intact.
-- **12-seat Startup Co-pilot:** a one-line goal becomes an editable 8-module plan; twelve specialized seats execute task cards in dependency order.
-- **Dazhihui AI:** multi-model chat, tool calling and split-screen comparison, local free engine first.
-- **Joint operations & ledger:** joint projects, task marketplace, agreements, revenue accounting and commission settlement sheets in one workflow.
-- **Bilingual landing pages:** Chinese at <https://yjw0806.github.io/> and English at <https://yjw0806.github.io/en/>, mirrored section by section with a language switch at the top.
+- **方向有依据**：创业想法库联网检索公开来源，并逐条核算成本、工时、毛利；算不过来的方向会被现实门槛拦下。
+- **行动有闭环**：一句话目标拆成 8 个可验证模块，从方向、计划、执行到经营与智能协同，每一步都有可检查的交付物。
+- **成本有边界**：默认使用本机免费引擎；切换到付费模型前明确展示费用与用量提示，把 API 消耗控制在用户知情范围内。
 
-## Core capabilities
+## 一套系统，五层能力
 
-| Module | Problem solved | User value |
+| 层级 | 模块 | 解决的问题 |
 | --- | --- | --- |
-| Onboarding progress | Not sure what to do after signing up | 4-step tracker: join → first plan → plan steps → first outcome |
-| First task: My First Action Plan | Empty workspace after registration | Enter goal + blocker, get an actionable draft immediately |
-| Next-step task flow | No follow-through after one step | Keeps recommending the next action based on progress |
-| In-task AI team & action cards | Plain Q&A rarely becomes a result | 3-stage action card draft → user accepts → saved to outcomes |
-| My Outcomes & Reuse Center | Outcomes scattered and not reusable | Review real outcomes; "Start from this" pre-fills a new task |
-| End-to-end status & recovery | Nobody tells you when you're stuck | Live progress, clear failure messages, first drop-off recovery |
-| Startup Co-pilot | Turning an idea into a plan is slow | One-line goal → editable 8-module plan, 12-seat task cards |
-| Dazhihui AI | Single model, single view | Multi-model chat, tool calls, split-screen, explicit paid-model cost |
-| Email / SMS auth & 200MB cloud storage | Entry and persistence | Per-account isolation, device management, session export, files follow the account |
-| Channel attribution & promotion tracking | Hard to see which channel brings leads | Dedicated links / QR codes per channel, daily / weekly summaries |
+| 方向层 | 创业想法库 | 这个方向在现实中算得过来吗？公开来源能否支撑？ |
+| 计划层 | 创业陪跑 | 把一句话目标拆成 8 个可验证模块、步骤与检查点 |
+| 执行层 | AI 原生联营 | 围绕真实任务组织 AI 协作与交付 |
+| 经营层 | 联合运营工作台 | 把推广、内容、数据与复盘放进同一套工作流 |
+| 智能层 | 大智汇 AI | 负责任务分类、调研、结论与建议，并保留人工确认 |
 
-## Product principles & boundaries
+## 三步开始
 
-- **Turn AI into real work:** every feature lands on a real task, one confirmation and a reusable outcome.
-- **Human confirmation:** AI output is a reference draft; publishing, transactions, contracts and commitments are confirmed by the user.
-- **Real data only:** no fabricated numbers or fake lists; empty states are honest and traceable.
-- **Zero cost first:** local free engine by default; paid models disclose cost up front.
-- **Platform role boundary:** Zhilianhui provides information matching and workflow tooling only — it does not hold funds, guarantee performance or process settlements on users' behalf.
-- **English mode protection:** user nicknames, input, AI message bodies and real business records keep their original language and are never altered.
+1. **写下第一句话**：用一句话描述你想验证的创业方向或要完成的任务。
+2. **核对现实与草案**：查看 7 道现实门槛的核算结果、公开来源与可编辑参考草案。
+3. **确认并推进交付**：关键动作由你确认后执行，结果沉淀为可复盘的记录。
 
-## Repository layout
+## 工作方式
 
-```text
-docs/index.html            # Full English landing page (mirrors https://yjw0806.github.io/en/)
-site-root/index.html       # Chinese landing page (published to https://yjw0806.github.io/)
-site-root/en/index.html    # English landing page
-site-root/first-minute.html / site-root/en/first-minute.html   # First-minute guides (ZH / EN)
-site-root/llms.txt / site-root/sitemap.xml                     # Bilingual index & sitemap
-```
+- AI 生成内容是**可编辑的参考草案**，关键动作由用户确认后执行。
+- 页面数据来自真实业务记录；当前无记录时展示真实空态，不编造数据。
+- 默认本机免费引擎，付费 API 调用前明确标注费用并提示。
+- 平台提供信息撮合与流程工具服务；资金托管、履约担保与结算由交易各方自行安排。
 
-> This public repository contains only documentation and promo pages. Full front-end/back-end source has not been synced here; never push `.env`, databases, logs or secrets.
+## 2026-12-20 推广与产品更新
 
-## Contact & community
-
-- Email: <1204776001@qq.com>
-- WeChat group: scan the QR code below to join the Zhilianhui community (valid until Dec 25; email us if expired)
-- QR image: <https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7>
-
-## Notes
-
-- 中文版说明与最新动态见中文主页：<https://yjw0806.github.io/>
-- If you still see an older interface after updates, refresh or reopen the beta link.
-- Promo pages are self-contained single-file HTML with inline CSS and no external scripts or fonts; only the WeChat group QR code is an external image.
+- 推广内容结构参考两个高星 GitHub 项目 README 的信息组织方式：`FoundationAgents/MetaGPT`（约 71.8k stars）的「一句话输入 → 明确交付物 → SOP 流程」与 `kortix-ai/CompanyOS`（约 20.9k stars）的「品类定位 → 问题拆解 → 系统分层 → 三步开始」；仅借鉴信息结构，产品文案与数据全部来自星耀枢纽真实能力。
+- 中英文推广页统一升级为 v3：首屏定位、三张价值卡、五层系统、三步开始、真实亮点与工作方式说明均已完成同步。
+- 中英文演示视频上线：开头为完整星耀枢纽开场动画，随后呈现存在意义、五步闭环与 5 段真实产品界面。
+- 公开展示页：<https://yjw0806.github.io/> ｜ <https://yjw0806.github.io/en/>
