@@ -1,26 +1,50 @@
-# 星耀枢纽 · Stellar Hub
+<div align="center">
+  <img src="https://aka.doubaocdn.com/s/j2etOP1Ktn" alt="星耀枢纽 Stellar Hub — 把 AI 扣进现实" width="760" />
+  <h1>星耀枢纽 · Stellar Hub</h1>
+  <p><strong>先算账，再创业。</strong>一句话目标，启动一套可验证、可确认、可复盘的 AI 创业运营系统。</p>
+  <p>
+    <img src="https://img.shields.io/badge/Product-v3.0.0%20public%20beta-0B7285?style=flat-square" alt="产品版本：v3.0.0 公测" />
+    <img src="https://img.shields.io/badge/Site-v4.4-1C7ED6?style=flat-square" alt="展示页版本：v4.4" />
+    <img src="https://img.shields.io/badge/Languages-中文%20%2F%20English-2B8A3E?style=flat-square" alt="中文 / English" />
+  </p>
+  <p>
+    <a href="https://yjw0806.github.io/">中文主页</a> ·
+    <a href="https://yjw0806.github.io/first-minute.html">1 分钟指南</a> ·
+    <a href="https://yjw0806.github.io/articles/v3-8-modules.html">完整说明</a> ·
+    <a href="https://github.com/yjw0806/xingyao-hub/issues">反馈与建议</a>
+  </p>
+</div>
 
-**一句话目标，启动一套可验证、可确认、可复盘的 AI 创业运营系统。**
+> **仓库说明**：本仓库用于公开星耀枢纽的产品说明、平台功能地图、演示视频与反馈入口；产品源代码暂未开源。公开展示页源文件见 [yjw0806.github.io](https://github.com/yjw0806/yjw0806.github.io)。
 
-> One goal. Launch an AI venture operating system built to validate, confirm and review every step.
+## 30 秒看懂
 
-星耀枢纽把 AI 能力接入可执行的创业运营流程：先用 **7 道现实门槛**算清启动成本、工时、单位毛利与 7 天付费验证，再把目标拆成 **8 个可验证模块**，按「方向层 → 计划层 → 执行层 → 经营层 → 智能层」五层系统推进到执行、交付与复盘。大智汇 AI 覆盖 **8 类运营场景**，全站 AI 助手可查真实数据、写入经确认并留痕撤销，桌面伙伴 **A-Yao** 提供日报、对话与模型跟随，支持中英文双语切换。
+星耀枢纽把 AI 能力接入可执行的创业运营流程：
+
+1. **先过现实门槛**：核算启动成本、工时、单位毛利、生活费、周转金、产能、7 天付费验证、停止条件与合规。算不过来就拒收，缺证据标「待补证」。
+2. **拆成 8 个可验证模块**：创业诊断、机会雷达、客户验证、定位与主张、MVP 设计、获客实验、增长复盘、财务与联营。
+3. **接进五层系统**：方向层 → 计划层 → 执行层 → 经营层 → 智能层，推进到执行、交付、结算与复盘。
+4. **把边界写进产品**：默认本机免费模型；AI 输出是可编辑的参考草案，关键动作由人确认后执行；数据取自真实业务记录，没有记录就显示真实空态。
 
 ## 马上体验
 
-- **中文公测入口**：<https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
-- **中文展示主页**：<https://yjw0806.github.io/>
-- **English landing page**：<https://yjw0806.github.io/en/>
-- **中文完整说明**：<https://yjw0806.github.io/articles/v3-8-modules.html>
-- **English full article**：<https://yjw0806.github.io/en/articles/v3-8-modules.html>
-- **中文 1 分钟看懂星耀枢纽**：<https://yjw0806.github.io/first-minute.html>
-- **Stellar Hub in One Minute (English)**：<https://yjw0806.github.io/en/first-minute.html>
-- **反馈与建议**：[GitHub Issues](https://github.com/yjw0806/xingyao-hub/issues)
+| 入口 | 链接 | 说明 |
+| --- | --- | --- |
+| 中文公测 | <https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1> | 星耀枢纽 v3.0.0 公测入口 |
+| 中文展示页 | <https://yjw0806.github.io/> | 平台功能地图、五层系统、演示视频与 FAQ |
+| English landing | <https://yjw0806.github.io/en/> | English feature map, workflow and quick start |
+| 中文完整说明 | <https://yjw0806.github.io/articles/v3-8-modules.html> | 7 道门槛、8 个模块与完整功能说明 |
+| English full article | <https://yjw0806.github.io/en/articles/v3-8-modules.html> | Full English product guide |
+| 1 分钟指南 | <https://yjw0806.github.io/first-minute.html> | 中文快速上手 |
+| English guide | <https://yjw0806.github.io/en/first-minute.html> | Stellar Hub in One Minute |
+| 反馈与建议 | <https://github.com/yjw0806/xingyao-hub/issues> | 通过 GitHub Issues 提交问题或建议 |
 
 ## 演示视频
 
 - **中文版（76.5 秒）**：完整开场动画 + 五步 AI 创业运营闭环 + 5 段真实产品界面：<https://aka.doubaocdn.com/s/OMC28wUzRf>
 - **English (75.1s)**：<https://aka.doubaocdn.com/s/hJDBp5zJUE>
+
+演示输入用于展示字段流程；客户、收入与市场规模等字段保持真实空白。
 
 ## 平台功能地图
 
@@ -34,10 +58,16 @@
 | **全站 AI 助手 + 桌面伙伴 A-Yao** | 业务页 AI 能力条、大智汇 AI 与经营顾问浮窗直接连接真实接口；桌面小窗支持要日报、充能、直接对话 | 查询返回真实条数或真实空态；写入先生成计划、确认后执行、留痕并支持撤销；桌宠跟随主界面语言与大智汇模型 |
 | **中英双语** | 中文 / English 一键切换，星域引擎、桌面伙伴与主界面同步跟随 | 英文模式下界面文案切换为英文，用户输入与真实业务记录保持原文，数据口径一致 |
 
-## 适合谁与更多真实能力
+## 适合谁
 
-- **适合谁**：一人公司与独立创始人；独立开发者与小团队；返乡创业者与本地项目；运营、增长与内容负责人。
-- **返乡生成**：填家乡地区、当地资源、个人技能、预算与每周可投入时间，联网调研并生成附公开来源的创业想法，再过 7 道现实门槛核算。
+- **一人公司与独立创始人**：手里有一句话想法，想先算清现实再投入时间与现金。
+- **独立开发者与小团队**：需要把目标拆成可执行模块，并在同一工作台跟踪交付与复盘。
+- **返乡创业者与本地项目**：可按家乡地区、当地资源、个人技能、预算与每周可投入时间生成附公开来源的创业想法。
+- **运营、增长与内容负责人**：用大智汇 AI 做目标拆解、活动策划、内容优化、增长与复盘。
+
+### 更多真实能力
+
+- **返乡生成**：填写家乡地区、当地资源、个人技能、预算与每周可投入时间，联网调研并生成附公开来源的创业想法，再过 7 道现实门槛核算。
 - **12 章创业方法论**：每章给出要点、可执行动作与原文直达，支持标记已读与展开全部要点。
 - **分账规则引擎**：为联营合作配置比例、固定金额、阶梯返利三种分账模式，支持版本化管理。
 - **全局搜索**：一个入口直达站内功能页、内部记录与 AI 联网搜索。
@@ -55,12 +85,12 @@
 2. **核对现实与草案**：查看 7 道现实门槛的核算结果、公开来源和 8 个模块草案；缺信息标「待补证」。
 3. **确认并推进交付**：选定模块与计划，确认后创建任务；在联合运营工作台跟踪待办、成果与结算，也可以交给大智汇 AI 做活动策划、内容优化与周复盘。
 
-## 2026-12-20 推广与产品更新
+## 2026-12-20 更新记录
 
 - **v4.4 适合谁与更多真实能力**：中英文主页新增 4 类用户卡片、4 项真实能力与 5 问 FAQ（含 FAQPage 结构化数据）；1 分钟指南、完整文章、llms.txt 与本 README 同步补充返乡生成、12 章创业方法论、分账规则引擎与全局搜索。
 - **v4.3 平台功能地图**：中英文主页新增 8 张平台能力卡；1 分钟指南、完整文章、README、llms.txt 同步补充大智汇 AI 8 类运营场景、全站 AI 助手审计/撤销、桌面伙伴 A-Yao 与双语数据口径，英文文案按英文阅读习惯重写。
 - **v4.2 视频与封面同步**：重新渲染中英文演示视频，视频内信息卡、5 段界面字幕与片尾统一口径，修复中文片尾与封面缺字/重叠；中英文海报使用新封面。
-- **v4.1 结构升级**：参考高星 GitHub 项目 README 的信息组织方式（一句话输入 → 明确交付物 → SOP 流程；品类定位 → 问题拆解 → 系统分层 → 三步开始），全部产品文案与数据来自星耀枢纽真实能力。
+- **v4.1 结构升级**：参考高星 GitHub 项目 README 的信息组织方式（一句话输入 → 明确交付物；品类定位 → 问题拆解 → 系统分层 → 三步开始），全部产品文案与数据来自星耀枢纽真实能力。
 - **公开展示页**：<https://yjw0806.github.io/> ｜ <https://yjw0806.github.io/en/>
 
 ## 工作方式
@@ -70,3 +100,12 @@
 - 默认本机免费模型；付费模型明示费用、按量计费与用量，切换前提示。
 - 全站 AI 助手的写入动作经确认后执行，留痕并支持撤销；账户、权限、配额等敏感页面由页面表单处理。
 - 平台提供信息撮合与流程工具服务；资金托管、履约担保与结算由交易各方自行安排。
+- 涉及法律、税务、投资等最终意见，请咨询相应持证专业人士。
+
+## 仓库结构
+
+| 路径 | 说明 |
+| --- | --- |
+| `README.md` | 项目总览、功能地图、快速入口与更新记录 |
+| `docs/` | 仓库附带的轻量说明页文件 |
+| 公开展示页源码 | 见 [yjw0806.github.io](https://github.com/yjw0806/yjw0806.github.io) |
