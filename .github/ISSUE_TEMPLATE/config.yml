@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 1 分钟指南 / 1-minute guide
-    url: https://yjw0806.github.io/en/first-minute.html
-    about: 先看快速上手说明；中文指南见 https://yjw0806.github.io/first-minute.html
-  - name: 完整说明 / Full guide
-    url: https://yjw0806.github.io/en/articles/v3-8-modules.html
-    about: 7 道现实门槛、8 个可验证模块与五层系统完整说明
-  - name: 安全披露 / Security report
-    url: https://github.com/yjw0806/xingyao-hub/blob/main/SECURITY.md
-    about: 安全问题请勿公开提交，按 SECURITY.md 私密报告
+  - name: 进入中文公测
+    url: https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1&ch=github&pid=jpr_fc827240f5f1
+    about: 体验星耀枢纽 v3.0.0 中文公测
+  - name: 中文演示视频
+    url: https://aka.doubaocdn.com/s/OMC28wUzRf
+    about: 播放 76.5 秒中文完整演示
+  - name: 安全问题私密报告
+    url: mailto:1204776001@qq.com
+    about: 请勿在公开议题中披露安全问题
