@@ -1,0 +1,65 @@
+name: 问题反馈 / Bug report
+description: 提交可复现的产品、展示页或文档问题
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请先移除密码、验证码、API Key、Token、账号邮箱/手机号与未公开的业务数据。
+        安全问题请不要在这里公开，按 [SECURITY.md](https://github.com/yjw0806/xingyao-hub/blob/main/SECURITY.md) 私密报告。
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题摘要 / Summary
+      description: 用一两句话说明发生了什么
+      placeholder: 例如：打开「收益与结算」页面时出现空白区域
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 页面或文档位置 / Where
+      description: 产品页面路径、浏览器地址或仓库文件路径
+      placeholder: 例如：/settlement 或 README.en.md
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 请给出最小可复现步骤
+      placeholder: |
+        1. 打开 ...
+        2. 点击 ...
+        3. 看到 ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果 / Expected
+      description: 你期望看到什么
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果 / Actual
+      description: 实际发生了什么；如有截图可在此说明
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 环境 / Environment
+      description: 浏览器与版本、操作系统、屏幕宽度、语言设置
+      placeholder: 例如：Edge 版本、Windows 11、1920×1080、中文
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私确认 / Privacy check
+      options:
+        - label: 我已移除账号、密钥、验证码与未公开的业务数据
+          required: true
