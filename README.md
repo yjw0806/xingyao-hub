@@ -92,7 +92,7 @@
 | 入口 | 链接 | 说明 |
 | --- | --- | --- |
 | 公测入口 | [进入星耀枢纽](https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1&ch=github&pid=jpr_fc827240f5f1) | 公测进行中，来星耀枢纽，找到你的位置 |
-| 产品展示页 | <https://yjw0806.github.io/> | 品牌、六个功能与公测入口 |
+| 产品展示页 | <https://yjw0806.github.io/xingyao-hub/> | 品牌、六个功能与公测入口 |
 | GitHub 议题 | <https://github.com/yjw0806/xingyao-hub/issues> | 提交可复现的问题、文档纠错与功能建议 |
 | 安全披露 | [安全说明](SECURITY.md) | 请勿在公开议题中披露安全问题 |
 | 贡献指南 | [参与贡献](CONTRIBUTING.md) | 文档纠错与功能建议的提交方式 |
